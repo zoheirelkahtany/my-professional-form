@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نموذج تقديم طلب</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0; /* خلفية رمادية فاتحة */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* توسيط المحتوى أفقياً */
+            padding: 20px 10px;
+            margin: 0;
+        }
+        .header {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+        .form-container {
+            max-width: 800px;
+            width: 100%;
+        }
+        h1 {
+            color: #333;
+            font-size: 24px;
+        }
+        p {
+            color: #666;
+        }
+        /* كود لتعديل الـ iframe */
+        .form-container iframe {
+             /* هنا يتم توسيع النموذج ليشغل عرض الحاوية بالكامل */
+             width: 100% !important; 
+             /* الارتفاع المقترح، يمكنك تعديله ليناسب طول النموذج */
+             height: 1200px !important; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>[اسم شركتك أو المؤسسة]</h1>
+        <p>نموذج تقديم طلب احترافي. يرجى تعبئة البيانات المطلوبة بدقة.</p>
+    </div>
+
+    <div class="form-container">
+        <iframe 
+            src="https://docs.google.com/forms/d/e/1FAIpQLSergq9-mZ5Y-AT2jALRYzVG6KMWJNkUHqMs7FC3H688758Rqg/viewform?embedded=true" 
+            width="100%" 
+            height="1200" 
+            frameborder="0" 
+            marginheight="0" 
+            marginwidth="0">
+            جارٍ التحميل...
+        </iframe>
+    </div>
+
+</body>
+</html>
